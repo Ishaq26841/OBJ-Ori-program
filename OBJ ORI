@@ -1,0 +1,52 @@
+class student:
+    grade = 3
+    school_name = "ABC"
+    
+    print("Grade:", grade)
+
+obj = student()
+
+print("Your School name:", obj.school_name)
+
+
+class studentinfo:
+    def __init__(self,name,grade):
+        
+        self.name = name 
+        self.grade = grade 
+    
+def display(self):
+    print("Your name is", self.name)
+
+obj = studentinfo("Ishaq", 3)
+print("Your School name:", obj.name)
+
+
+class Vehicle:
+    def __init__(self,max_speed,mileage):
+        
+        self.max_speed = max_speed 
+        self.mileage = mileage 
+        
+modleX = Vehicle(240,18)
+
+print("Model Max speed:", modleX.max_speed)
+print("Modle mileage :", modleX.mileage)
+
+class Parrot:
+    species = "Bird"
+    
+    def __init__(self,name,age):
+        
+    
+        self.name = name 
+        self.age = age 
+    
+blu = Parrot("Blu", 10)
+woo = Parrot("Woo", 15)
+
+print("Blu is a {}".format(blu.species))
+print("Woo is a {}".format(woo.species))
+
+print("{} is {} years old".format(blu.name,blu.age))
+print("{} is {} years old".format(woo.name,woo.age))
